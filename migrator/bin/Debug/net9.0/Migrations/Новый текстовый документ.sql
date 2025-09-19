@@ -1,0 +1,6 @@
+CREATE TABLE Users (
+    Id INT IDENTITY PRIMARY KEY,
+    Name NVARCHAR(50),
+    Adress NVARCHAR(50)
+
+);

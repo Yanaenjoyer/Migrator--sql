@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041C\u0430\u043A\\Desktop\\migrator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{46B4328A-3653-4C54-B2F0-067330727CAB}|migrator\\migrator.csproj|c:\\users\\\u043C\u0430\u043A\\desktop\\migrator\\migrator\\migratormetod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46B4328A-3653-4C54-B2F0-067330727CAB}|migrator\\migrator.csproj|solutionrelative:migrator\\migratormetod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46B4328A-3653-4C54-B2F0-067330727CAB}|migrator\\migrator.csproj|c:\\users\\\u043C\u0430\u043A\\desktop\\migrator\\migrator\\migrationshash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46B4328A-3653-4C54-B2F0-067330727CAB}|migrator\\migrator.csproj|solutionrelative:migrator\\migrationshash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46B4328A-3653-4C54-B2F0-067330727CAB}|migrator\\migrator.csproj|c:\\users\\\u043C\u0430\u043A\\desktop\\migrator\\migrator\\getdatabasetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46B4328A-3653-4C54-B2F0-067330727CAB}|migrator\\migrator.csproj|solutionrelative:migrator\\getdatabasetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46B4328A-3653-4C54-B2F0-067330727CAB}|migrator\\migrator.csproj|c:\\users\\\u043C\u0430\u043A\\desktop\\migrator\\migrator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46B4328A-3653-4C54-B2F0-067330727CAB}|migrator\\migrator.csproj|solutionrelative:migrator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "migratormetod.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\\Desktop\\migrator\\migrator\\migratormetod.cs",
+              "RelativeDocumentMoniker": "migrator\\migratormetod.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\\Desktop\\migrator\\migrator\\migratormetod.cs",
+              "RelativeToolTip": "migrator\\migratormetod.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T15:48:11.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MigrationsHash.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\\Desktop\\migrator\\migrator\\MigrationsHash.cs",
+              "RelativeDocumentMoniker": "migrator\\MigrationsHash.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\\Desktop\\migrator\\migrator\\MigrationsHash.cs",
+              "RelativeToolTip": "migrator\\MigrationsHash.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T20:14:58.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GetDataBaseType.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\\Desktop\\migrator\\migrator\\GetDataBaseType.cs",
+              "RelativeDocumentMoniker": "migrator\\GetDataBaseType.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\\Desktop\\migrator\\migrator\\GetDataBaseType.cs",
+              "RelativeToolTip": "migrator\\GetDataBaseType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T15:23:12.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\\Desktop\\migrator\\migrator\\Program.cs",
+              "RelativeDocumentMoniker": "migrator\\Program.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\\Desktop\\migrator\\migrator\\Program.cs",
+              "RelativeToolTip": "migrator\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T15:11:23.079Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
